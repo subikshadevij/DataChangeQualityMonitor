@@ -1,0 +1,2 @@
+record_index,column_name,issue,severity
+3503,closed_date,Closing date is earlier than creation date,High

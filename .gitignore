@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Local database
+*.db
+
+# Power BI temporary/backup files
+*.bak
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db

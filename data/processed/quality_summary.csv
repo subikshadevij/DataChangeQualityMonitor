@@ -1,0 +1,13 @@
+Metric,Value
+Total records,5000
+Missing unique keys,0
+Duplicate unique keys,0
+Unexpected or missing statuses,0
+Invalid created dates,0
+Closed complaints missing closing date,0
+Invalid closing dates,0
+Dates before creation date,1
+Invalid latitude,0
+Invalid longitude,0
+Coordinate mismatches,0
+Total validation issues,1

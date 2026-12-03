@@ -1,0 +1,34 @@
+column_name,missing_count,missing_percentage,interpretation
+descriptor,73,1.46,Needs review; investigate why values are missing
+incident_zip,54,1.08,Needs review; investigate why values are missing
+intersection_street_1,1878,37.56,Context-dependent field; check complaint applicability
+intersection_street_2,1877,37.54,Context-dependent field; check complaint applicability
+address_type,36,0.72,Needs review; investigate why values are missing
+city,278,5.56,Needs review; investigate why values are missing
+facility_type,4999,99.98,Context-dependent field; check complaint applicability
+resolution_description,1485,29.7,Needs review; investigate why values are missing
+resolution_action_updated_date,1475,29.5,Needs review; investigate why values are missing
+council_district,102,2.04,Needs review; investigate why values are missing
+x_coordinate_state_plane,81,1.62,Needs review; investigate why values are missing
+y_coordinate_state_plane,81,1.62,Needs review; investigate why values are missing
+park_facility_name,3,0.06,Needs review; investigate why values are missing
+latitude,81,1.62,Needs review; investigate why values are missing
+longitude,81,1.62,Needs review; investigate why values are missing
+location,81,1.62,Needs review; investigate why values are missing
+location_type,344,6.88,Needs review; investigate why values are missing
+incident_address,137,2.74,Needs review; investigate why values are missing
+street_name,137,2.74,Needs review; investigate why values are missing
+cross_street_1,1885,37.7,Context-dependent field; check complaint applicability
+cross_street_2,1886,37.72,Context-dependent field; check complaint applicability
+landmark,2190,43.8,Context-dependent field; check complaint applicability
+bbl,491,9.82,Needs review; investigate why values are missing
+descriptor_2,2774,55.48,Context-dependent field; check complaint applicability
+closed_date,3162,63.24,3162 missing for non-closed records; 0 missing for closed records
+vehicle_type,4791,95.82,Context-dependent field; check complaint applicability
+bridge_highway_name,4973,99.46,Context-dependent field; check complaint applicability
+bridge_highway_segment,4973,99.46,Context-dependent field; check complaint applicability
+taxi_pick_up_location,4941,98.82,Context-dependent field; check complaint applicability
+bridge_highway_direction,4989,99.78,Context-dependent field; check complaint applicability
+road_ramp,4986,99.72,Context-dependent field; check complaint applicability
+taxi_company_borough,4995,99.9,Context-dependent field; check complaint applicability
+due_date,4999,99.98,Context-dependent field; check complaint applicability
